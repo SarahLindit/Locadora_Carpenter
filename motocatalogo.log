@@ -1,0 +1,630 @@
+2026-06-20 18:07:59,338 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-06-20 18:07:59,338 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-06-20 18:07:59,410 | INFO | discord.client | logging in using static token
+2026-06-20 18:08:00,452 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 3aa756d4882bf9b10f857a2910a321b8).
+2026-06-20 18:08:02,458 | INFO | motocatalogo | Bot conectado como Locadora Carpenter#6754
+2026-06-20 18:09:31,638 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986987108470835 responded with 429. Retrying in 0.30 seconds.
+2026-06-20 18:09:32,341 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986982691868733 responded with 429. Retrying in 0.41 seconds.
+2026-06-20 18:09:33,154 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986978115883020 responded with 429. Retrying in 0.61 seconds.
+2026-06-20 18:09:34,259 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986973195960351 responded with 429. Retrying in 0.51 seconds.
+2026-06-20 18:09:35,115 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986968586162217 responded with 429. Retrying in 0.64 seconds.
+2026-06-20 18:09:36,247 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517986963804651613 responded with 429. Retrying in 0.51 seconds.
+2026-06-20 18:09:47,948 | INFO | motocatalogo | Catálogo reconstruído: 12 publicações, 12 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-20 18:13:41,312 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-06-20 18:13:41,312 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-06-20 18:13:41,317 | INFO | discord.client | logging in using static token
+2026-06-20 18:13:42,040 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 3aeb8b6484b68ea9b0c9bd3f0c039207).
+2026-06-20 18:13:44,046 | INFO | motocatalogo | Bot conectado como Locadora Carpenter#6754
+2026-06-20 18:15:21,887 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999909654102027 responded with 429. Retrying in 0.30 seconds.
+2026-06-20 18:15:22,606 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999906416230503 responded with 429. Retrying in 0.38 seconds.
+2026-06-20 18:15:23,377 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999902968254617 responded with 429. Retrying in 0.61 seconds.
+2026-06-20 18:15:24,365 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999899260485765 responded with 429. Retrying in 0.62 seconds.
+2026-06-20 18:15:25,354 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999895062249646 responded with 429. Retrying in 0.63 seconds.
+2026-06-20 18:15:26,326 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1517999891715199117 responded with 429. Retrying in 0.66 seconds.
+2026-06-20 18:15:40,496 | INFO | motocatalogo | Catálogo reconstruído: 12 publicações, 12 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-20 19:22:01,873 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-20 19:39:28,367 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-20 20:04:58,679 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-20 23:41:11,384 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 00:00:03,428 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001395725242439 responded with 429. Retrying in 0.32 seconds.
+2026-06-21 00:00:04,125 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001389543100540 responded with 429. Retrying in 0.62 seconds.
+2026-06-21 00:00:05,113 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001386023948382 responded with 429. Retrying in 0.63 seconds.
+2026-06-21 00:00:06,093 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001382089818143 responded with 429. Retrying in 0.65 seconds.
+2026-06-21 00:00:07,094 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001377941524643 responded with 429. Retrying in 0.64 seconds.
+2026-06-21 00:00:08,302 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001371553595545 responded with 429. Retrying in 0.44 seconds.
+2026-06-21 00:00:09,210 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001366562504818 responded with 429. Retrying in 0.54 seconds.
+2026-06-21 00:00:10,508 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518001360707129456 responded with 429. Retrying in 0.30 seconds.
+2026-06-21 00:00:27,333 | INFO | motocatalogo | Catálogo reconstruído: 15 publicações, 15 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-21 00:31:44,279 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 01:19:31,694 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 01:47:53,838 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 03:17:08,095 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 05:51:04,865 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 07:59:03,644 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 11:51:05,612 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 14:04:28,726 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 14:28:19,979 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 15:50:15,665 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 17:55:35,360 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 21:06:07,831 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-21 22:48:42,569 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088155599999039 responded with 429. Retrying in 0.30 seconds.
+2026-06-21 22:48:43,223 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088151158227096 responded with 429. Retrying in 0.64 seconds.
+2026-06-21 22:48:44,196 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088146624057507 responded with 429. Retrying in 0.66 seconds.
+2026-06-21 22:48:45,283 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088142316634304 responded with 429. Retrying in 0.57 seconds.
+2026-06-21 22:48:46,198 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088138478584030 responded with 429. Retrying in 0.66 seconds.
+2026-06-21 22:48:47,206 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088134611697756 responded with 429. Retrying in 0.65 seconds.
+2026-06-21 22:48:48,215 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088130757132392 responded with 429. Retrying in 0.64 seconds.
+2026-06-21 22:48:49,339 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088124272738356 responded with 429. Retrying in 0.52 seconds.
+2026-06-21 22:48:50,228 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088118991847498 responded with 429. Retrying in 0.63 seconds.
+2026-06-21 22:48:51,233 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518088114977898699 responded with 429. Retrying in 0.64 seconds.
+2026-06-21 22:49:09,317 | INFO | motocatalogo | Catálogo reconstruído: 16 publicações, 16 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-21 23:33:19,675 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 00:00:04,498 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432585049440297 responded with 429. Retrying in 0.30 seconds.
+2026-06-22 00:00:05,204 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432580490231819 responded with 429. Retrying in 0.44 seconds.
+2026-06-22 00:00:06,252 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432575851331665 responded with 429. Retrying in 0.40 seconds.
+2026-06-22 00:00:07,169 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432571850096703 responded with 429. Retrying in 0.49 seconds.
+2026-06-22 00:00:08,356 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432568159109302 responded with 429. Retrying in 0.30 seconds.
+2026-06-22 00:00:09,014 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432563788644423 responded with 429. Retrying in 0.64 seconds.
+2026-06-22 00:00:10,015 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432560240132106 responded with 429. Retrying in 0.64 seconds.
+2026-06-22 00:00:11,107 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518432555844767778 responded with 429. Retrying in 0.56 seconds.
+2026-06-22 00:00:29,073 | INFO | motocatalogo | Catálogo reconstruído: 16 publicações, 16 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-22 00:45:38,841 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 02:59:54,153 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 04:35:05,828 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 04:53:18,413 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 06:06:06,913 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 07:13:58,985 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 07:29:00,714 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 09:56:54,065 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 11:33:56,545 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 15:10:44,698 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 15:39:08,871 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 16:34:15,440 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 17:44:42,889 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 20:28:24,502 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-22 22:29:16,669 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 00:00:04,665 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450543062810695 responded with 429. Retrying in 0.30 seconds.
+2026-06-23 00:00:05,415 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450538663116941 responded with 429. Retrying in 0.30 seconds.
+2026-06-23 00:00:06,238 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450534678528251 responded with 429. Retrying in 0.45 seconds.
+2026-06-23 00:00:07,076 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450530995666945 responded with 429. Retrying in 0.61 seconds.
+2026-06-23 00:00:08,123 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450527426314322 responded with 429. Retrying in 0.57 seconds.
+2026-06-23 00:00:09,061 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450521923653714 responded with 429. Retrying in 0.63 seconds.
+2026-06-23 00:00:10,138 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450517586477109 responded with 429. Retrying in 0.55 seconds.
+2026-06-23 00:00:11,319 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450513559945307 responded with 429. Retrying in 0.37 seconds.
+2026-06-23 00:00:12,121 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518450507004383252 responded with 429. Retrying in 0.57 seconds.
+2026-06-23 00:00:32,554 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-23 02:14:15,800 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 04:39:27,683 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 08:12:54,289 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 08:51:40,546 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 11:05:10,030 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 11:31:54,473 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 12:12:10,076 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 13:10:37,230 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 14:39:34,896 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 15:10:11,155 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 17:55:31,278 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 18:54:33,059 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 19:55:08,610 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-23 21:13:41,296 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 00:00:03,210 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812946661376203 responded with 429. Retrying in 0.36 seconds.
+2026-06-24 00:00:04,076 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812942475198607 responded with 429. Retrying in 0.50 seconds.
+2026-06-24 00:00:05,084 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812937324859443 responded with 429. Retrying in 0.48 seconds.
+2026-06-24 00:00:06,117 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812932551737516 responded with 429. Retrying in 0.51 seconds.
+2026-06-24 00:00:07,096 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812928784994395 responded with 429. Retrying in 0.47 seconds.
+2026-06-24 00:00:07,953 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812924762788022 responded with 429. Retrying in 0.61 seconds.
+2026-06-24 00:00:09,059 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812917494190352 responded with 429. Retrying in 0.52 seconds.
+2026-06-24 00:00:09,987 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812910569263249 responded with 429. Retrying in 0.58 seconds.
+2026-06-24 00:00:11,077 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812905879896167 responded with 429. Retrying in 0.49 seconds.
+2026-06-24 00:00:11,990 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1518812899651354787 responded with 429. Retrying in 0.59 seconds.
+2026-06-24 00:00:33,080 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-24 00:42:41,678 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 01:23:03,074 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 01:48:04,754 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 05:25:10,461 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 06:01:11,103 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 07:20:10,766 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 08:31:56,120 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 09:16:17,564 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 11:54:06,230 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 12:21:38,663 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 12:52:36,896 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 15:39:16,315 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 16:38:03,198 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175338255454402 responded with 429. Retrying in 0.45 seconds.
+2026-06-24 16:38:04,040 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175333738315888 responded with 429. Retrying in 0.60 seconds.
+2026-06-24 16:38:05,142 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175329552269403 responded with 429. Retrying in 0.50 seconds.
+2026-06-24 16:38:06,026 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175319334948956 responded with 429. Retrying in 0.61 seconds.
+2026-06-24 16:38:07,021 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175311017902105 responded with 429. Retrying in 0.63 seconds.
+2026-06-24 16:38:08,047 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175306265624708 responded with 429. Retrying in 0.60 seconds.
+2026-06-24 16:38:08,996 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175301010161817 responded with 429. Retrying in 0.65 seconds.
+2026-06-24 16:38:10,057 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175296698421393 responded with 429. Retrying in 0.59 seconds.
+2026-06-24 16:38:11,112 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175291510063327 responded with 429. Retrying in 0.54 seconds.
+2026-06-24 16:38:12,017 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519175286330097744 responded with 429. Retrying in 0.62 seconds.
+2026-06-24 16:38:29,948 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-24 19:10:12,354 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 19:45:29,999 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-24 21:52:39,567 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 00:00:03,222 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426477110591551 responded with 429. Retrying in 0.50 seconds.
+2026-06-25 00:00:04,180 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426473088385287 responded with 429. Retrying in 0.54 seconds.
+2026-06-25 00:00:05,197 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426469053337741 responded with 429. Retrying in 0.52 seconds.
+2026-06-25 00:00:06,199 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426464183746731 responded with 429. Retrying in 0.52 seconds.
+2026-06-25 00:00:07,347 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426460241363046 responded with 429. Retrying in 0.38 seconds.
+2026-06-25 00:00:08,257 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426456210640908 responded with 429. Retrying in 0.46 seconds.
+2026-06-25 00:00:09,488 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426452406407311 responded with 429. Retrying in 0.30 seconds.
+2026-06-25 00:00:10,137 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426448631271445 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 00:00:11,121 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426444848009378 responded with 429. Retrying in 0.60 seconds.
+2026-06-25 00:00:12,113 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519426440930660375 responded with 429. Retrying in 0.61 seconds.
+2026-06-25 00:00:31,851 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-25 00:22:14,742 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537720333172788 responded with 429. Retrying in 0.30 seconds.
+2026-06-25 00:22:15,392 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537716176355369 responded with 429. Retrying in 0.65 seconds.
+2026-06-25 00:22:16,376 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537712321921146 responded with 429. Retrying in 0.66 seconds.
+2026-06-25 00:22:17,357 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537708232609904 responded with 429. Retrying in 0.68 seconds.
+2026-06-25 00:22:18,409 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537704390496392 responded with 429. Retrying in 0.63 seconds.
+2026-06-25 00:22:19,460 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537700275752981 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 00:22:20,392 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537693598679092 responded with 429. Retrying in 0.65 seconds.
+2026-06-25 00:22:21,463 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537688871702692 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 00:22:22,418 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537684555501731 responded with 429. Retrying in 0.63 seconds.
+2026-06-25 00:22:23,404 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537680075984932 responded with 429. Retrying in 0.63 seconds.
+2026-06-25 00:22:24,405 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519537674585772234 responded with 429. Retrying in 0.63 seconds.
+2026-06-25 00:22:41,545 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-25 01:02:54,042 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 04:42:55,246 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 06:11:02,546 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 07:56:33,124 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 10:05:15,527 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543300263120999 responded with 429. Retrying in 0.62 seconds.
+2026-06-25 10:05:16,523 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543296714735627 responded with 429. Retrying in 0.62 seconds.
+2026-06-25 10:05:17,534 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543293166227468 responded with 429. Retrying in 0.60 seconds.
+2026-06-25 10:05:18,549 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543288191778867 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 10:05:19,558 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543284236554252 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 10:05:20,551 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543278847004695 responded with 429. Retrying in 0.58 seconds.
+2026-06-25 10:05:21,582 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543274510225439 responded with 429. Retrying in 0.56 seconds.
+2026-06-25 10:05:22,494 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543270349340723 responded with 429. Retrying in 0.65 seconds.
+2026-06-25 10:05:23,540 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543267077787720 responded with 429. Retrying in 0.59 seconds.
+2026-06-25 10:05:24,594 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519543263021764752 responded with 429. Retrying in 0.54 seconds.
+2026-06-25 10:05:45,244 | INFO | motocatalogo | Catálogo reconstruído: 17 publicações, 17 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-25 10:21:11,510 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 10:57:03,778 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 11:47:07,304 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 14:41:49,889 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 17:10:51,330 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 17:45:29,268 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 18:23:02,271 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 22:16:13,240 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-25 22:41:39,218 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 00:00:03,434 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690039448309921 responded with 429. Retrying in 0.48 seconds.
+2026-06-26 00:00:04,308 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690035182571591 responded with 429. Retrying in 0.60 seconds.
+2026-06-26 00:00:05,330 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690029977436343 responded with 429. Retrying in 0.58 seconds.
+2026-06-26 00:00:06,284 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690025309175869 responded with 429. Retrying in 0.63 seconds.
+2026-06-26 00:00:07,711 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690020230004899 responded with 429. Retrying in 0.30 seconds.
+2026-06-26 00:00:08,437 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690016270585907 responded with 429. Retrying in 0.49 seconds.
+2026-06-26 00:00:09,452 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690010750750720 responded with 429. Retrying in 0.47 seconds.
+2026-06-26 00:00:10,453 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690006665498858 responded with 429. Retrying in 0.47 seconds.
+2026-06-26 00:00:11,384 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519690001540186315 responded with 429. Retrying in 0.53 seconds.
+2026-06-26 00:00:12,349 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519689996804685996 responded with 429. Retrying in 0.57 seconds.
+2026-06-26 00:00:13,317 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519689992069316800 responded with 429. Retrying in 0.60 seconds.
+2026-06-26 00:00:14,525 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519689987665428621 responded with 429. Retrying in 0.40 seconds.
+2026-06-26 00:00:15,313 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519689980308492298 responded with 429. Retrying in 0.60 seconds.
+2026-06-26 00:00:39,685 | INFO | motocatalogo | Catálogo reconstruído: 20 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-26 00:09:13,053 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 02:28:02,502 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 04:27:32,802 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 04:59:50,866 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 08:13:05,721 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 3aeb8b6484b68ea9b0c9bd3f0c039207.
+2026-06-26 11:07:13,660 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-06-26 11:07:13,661 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-06-26 11:07:13,667 | INFO | discord.client | logging in using static token
+2026-06-26 11:07:14,764 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 204d703365d08bc11f81117b7ced1e38).
+2026-06-26 11:07:16,769 | INFO | motocatalogo | Bot conectado como Locadora Carpenter#6754
+2026-06-26 14:07:01,531 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-26 17:41:47,406 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-26 21:12:29,364 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-26 21:37:07,315 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-26 22:40:34,763 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 00:00:05,384 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519900127764938833 responded with 429. Retrying in 0.32 seconds.
+2026-06-27 00:00:08,650 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519900113026420918 responded with 429. Retrying in 0.30 seconds.
+2026-06-27 00:00:12,606 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1519900090058281013 responded with 429. Retrying in 0.30 seconds.
+2026-06-27 00:00:46,657 | INFO | motocatalogo | Catálogo reconstruído: 20 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-27 00:02:11,959 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 01:06:33,889 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 03:50:43,589 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 06:02:55,415 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 07:06:33,831 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 08:01:09,833 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 08:17:03,736 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 11:43:30,770 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 12:33:27,322 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 15:15:40,394 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 15:42:20,754 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 19:11:22,734 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 19:53:15,376 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 20:15:08,069 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 21:08:51,788 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-27 22:20:45,268 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 00:00:02,440 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262561201651834 responded with 429. Retrying in 0.30 seconds.
+2026-06-28 00:00:03,236 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262555346534432 responded with 429. Retrying in 0.38 seconds.
+2026-06-28 00:00:04,073 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262550900707460 responded with 429. Retrying in 0.56 seconds.
+2026-06-28 00:00:05,174 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262546882297908 responded with 429. Retrying in 0.45 seconds.
+2026-06-28 00:00:05,951 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262543518470318 responded with 429. Retrying in 0.66 seconds.
+2026-06-28 00:00:06,986 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262526523150388 responded with 429. Retrying in 0.65 seconds.
+2026-06-28 00:00:08,107 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262521171349715 responded with 429. Retrying in 0.52 seconds.
+2026-06-28 00:00:09,038 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262517023178927 responded with 429. Retrying in 0.58 seconds.
+2026-06-28 00:00:10,612 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262513869193338 responded with 429. Retrying in 0.30 seconds.
+2026-06-28 00:00:11,285 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262495237832725 responded with 429. Retrying in 0.33 seconds.
+2026-06-28 00:00:12,213 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262482520838177 responded with 429. Retrying in 0.49 seconds.
+2026-06-28 00:00:13,080 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262477764628582 responded with 429. Retrying in 0.54 seconds.
+2026-06-28 00:00:13,987 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262472463028286 responded with 429. Retrying in 0.64 seconds.
+2026-06-28 00:00:14,957 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520262465890553907 responded with 429. Retrying in 0.66 seconds.
+2026-06-28 00:00:36,613 | INFO | motocatalogo | Catálogo reconstruído: 20 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-28 00:30:14,468 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 00:56:33,350 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 02:44:52,421 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 03:50:15,983 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 04:17:54,636 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 05:24:44,383 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 08:49:50,241 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 09:16:57,727 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 13:15:52,226 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 15:48:58,544 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 16:38:01,734 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 18:48:12,744 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-28 21:17:52,839 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 00:00:02,921 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624900753063979 responded with 429. Retrying in 0.63 seconds.
+2026-06-29 00:00:03,946 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624897003622561 responded with 429. Retrying in 0.61 seconds.
+2026-06-29 00:00:05,171 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624893543190720 responded with 429. Retrying in 0.38 seconds.
+2026-06-29 00:00:05,860 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624888220614709 responded with 429. Retrying in 0.69 seconds.
+2026-06-29 00:00:06,946 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624884906983606 responded with 429. Retrying in 0.61 seconds.
+2026-06-29 00:00:07,848 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624881253748747 responded with 429. Retrying in 0.70 seconds.
+2026-06-29 00:00:09,155 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624877239926850 responded with 429. Retrying in 0.40 seconds.
+2026-06-29 00:00:09,873 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624873683030117 responded with 429. Retrying in 0.68 seconds.
+2026-06-29 00:00:10,874 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624868461121599 responded with 429. Retrying in 0.68 seconds.
+2026-06-29 00:00:11,859 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624861276278848 responded with 429. Retrying in 0.69 seconds.
+2026-06-29 00:00:12,896 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624857229033475 responded with 429. Retrying in 0.66 seconds.
+2026-06-29 00:00:13,909 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624854351610097 responded with 429. Retrying in 0.65 seconds.
+2026-06-29 00:00:14,973 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520624849414782988 responded with 429. Retrying in 0.58 seconds.
+2026-06-29 00:00:39,642 | INFO | motocatalogo | Catálogo reconstruído: 20 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-29 00:58:48,098 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 04:12:26,033 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 06:19:33,668 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 06:54:51,514 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 07:45:50,293 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 09:09:59,642 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 11:05:05,360 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 12:35:05,855 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 13:47:09,083 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 15:11:25,215 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 18:33:39,412 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 20:00:09,192 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 20:35:54,902 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 21:28:53,749 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-29 22:58:05,264 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 00:00:02,897 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987296026071072 responded with 429. Retrying in 0.30 seconds.
+2026-06-30 00:00:03,730 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987292490137761 responded with 429. Retrying in 0.30 seconds.
+2026-06-30 00:00:04,398 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987287649910895 responded with 429. Retrying in 0.51 seconds.
+2026-06-30 00:00:05,276 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987283530973216 responded with 429. Retrying in 0.62 seconds.
+2026-06-30 00:00:06,336 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987278770704448 responded with 429. Retrying in 0.58 seconds.
+2026-06-30 00:00:07,291 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987273900855459 responded with 429. Retrying in 0.61 seconds.
+2026-06-30 00:00:08,227 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987269433917561 responded with 429. Retrying in 0.67 seconds.
+2026-06-30 00:00:09,210 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987265000538235 responded with 429. Retrying in 0.69 seconds.
+2026-06-30 00:00:10,289 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987261171404994 responded with 429. Retrying in 0.61 seconds.
+2026-06-30 00:00:11,237 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987256314269899 responded with 429. Retrying in 0.66 seconds.
+2026-06-30 00:00:12,256 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987252766019665 responded with 429. Retrying in 0.64 seconds.
+2026-06-30 00:00:13,541 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987247078539367 responded with 429. Retrying in 0.35 seconds.
+2026-06-30 00:00:14,296 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987241738932428 responded with 429. Retrying in 0.61 seconds.
+2026-06-30 00:00:15,269 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1520987237200957442 responded with 429. Retrying in 0.63 seconds.
+2026-06-30 00:00:39,611 | INFO | motocatalogo | Catálogo reconstruído: 20 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-06-30 02:01:44,234 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 05:29:02,387 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 09:27:03,417 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 11:20:35,755 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 14:46:29,665 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 16:44:57,912 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 16:54:10,325 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 17:38:51,130 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 20:09:30,986 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 21:06:58,694 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 21:59:15,164 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-06-30 22:45:20,980 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 00:00:03,178 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349687574265948 responded with 429. Retrying in 0.50 seconds.
+2026-07-01 00:00:04,010 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349684084342936 responded with 429. Retrying in 0.67 seconds.
+2026-07-01 00:00:05,234 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349680309731481 responded with 429. Retrying in 0.47 seconds.
+2026-07-01 00:00:06,055 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349675649859740 responded with 429. Retrying in 0.62 seconds.
+2026-07-01 00:00:06,967 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349671006634056 responded with 429. Retrying in 0.71 seconds.
+2026-07-01 00:00:08,020 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349666216607819 responded with 429. Retrying in 0.66 seconds.
+2026-07-01 00:00:09,215 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349661569581228 responded with 429. Retrying in 0.46 seconds.
+2026-07-01 00:00:10,043 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349657354174528 responded with 429. Retrying in 0.64 seconds.
+2026-07-01 00:00:11,104 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349653327646751 responded with 429. Retrying in 0.57 seconds.
+2026-07-01 00:00:12,065 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349649028349997 responded with 429. Retrying in 0.61 seconds.
+2026-07-01 00:00:13,029 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349645220053064 responded with 429. Retrying in 0.65 seconds.
+2026-07-01 00:00:14,016 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349637930356848 responded with 429. Retrying in 0.66 seconds.
+2026-07-01 00:00:14,996 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349634000420956 responded with 429. Retrying in 0.68 seconds.
+2026-07-01 00:00:16,001 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1521349626848874629 responded with 429. Retrying in 0.67 seconds.
+2026-07-01 00:00:41,209 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-01 01:23:00,834 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 05:14:07,791 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 06:42:14,159 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 07:23:50,551 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 09:00:01,508 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 09:27:58,726 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 10:43:23,244 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 11:43:46,488 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 13:38:22,343 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 15:12:01,041 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 15:50:09,910 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 16:57:59,587 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 20:45:45,328 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 204d703365d08bc11f81117b7ced1e38.
+2026-07-01 23:55:29,174 | WARNING | discord.client | PyNaCl is not installed, voice will NOT be supported
+2026-07-01 23:55:29,238 | WARNING | discord.client | davey is not installed, voice will NOT be supported
+2026-07-01 23:55:29,243 | INFO | discord.client | logging in using static token
+2026-07-01 23:55:30,029 | INFO | discord.gateway | Shard ID None has connected to Gateway (Session ID: 07965c4015014133938b3bb9a7d27aaa).
+2026-07-01 23:55:32,037 | INFO | motocatalogo | Bot conectado como Locadora Carpenter#6754
+2026-07-01 23:56:11,536 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065181469970504 responded with 429. Retrying in 0.50 seconds.
+2026-07-01 23:56:12,577 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065173534216354 responded with 429. Retrying in 0.46 seconds.
+2026-07-01 23:56:13,316 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065163401039886 responded with 429. Retrying in 0.72 seconds.
+2026-07-01 23:56:14,374 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065157725880433 responded with 429. Retrying in 0.66 seconds.
+2026-07-01 23:56:15,320 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065148573913213 responded with 429. Retrying in 0.72 seconds.
+2026-07-01 23:56:16,466 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065140231700534 responded with 429. Retrying in 0.57 seconds.
+2026-07-01 23:56:17,337 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065132241424385 responded with 429. Retrying in 0.70 seconds.
+2026-07-01 23:56:18,333 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065126050627666 responded with 429. Retrying in 0.71 seconds.
+2026-07-01 23:56:19,352 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065118073196658 responded with 429. Retrying in 0.68 seconds.
+2026-07-01 23:56:20,357 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065102986280991 responded with 429. Retrying in 0.68 seconds.
+2026-07-01 23:56:21,322 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065096992624866 responded with 429. Retrying in 0.71 seconds.
+2026-07-01 23:56:22,352 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065090835386380 responded with 429. Retrying in 0.68 seconds.
+2026-07-01 23:56:23,508 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522065084204060764 responded with 429. Retrying in 0.53 seconds.
+2026-07-01 23:56:43,557 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 20 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-02 00:00:03,214 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073480219201787 responded with 429. Retrying in 0.34 seconds.
+2026-07-02 00:00:03,888 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073476582604943 responded with 429. Retrying in 0.66 seconds.
+2026-07-02 00:00:05,054 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073472220663860 responded with 429. Retrying in 0.49 seconds.
+2026-07-02 00:00:05,942 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073466977652807 responded with 429. Retrying in 0.61 seconds.
+2026-07-02 00:00:07,109 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073462858846230 responded with 429. Retrying in 0.43 seconds.
+2026-07-02 00:00:07,838 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073459109269686 responded with 429. Retrying in 0.71 seconds.
+2026-07-02 00:00:08,929 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073455913210019 responded with 429. Retrying in 0.61 seconds.
+2026-07-02 00:00:09,937 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073452474007653 responded with 429. Retrying in 0.60 seconds.
+2026-07-02 00:00:11,069 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073447445041274 responded with 429. Retrying in 0.48 seconds.
+2026-07-02 00:00:11,951 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073443808575619 responded with 429. Retrying in 0.60 seconds.
+2026-07-02 00:00:13,033 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073440599937115 responded with 429. Retrying in 0.53 seconds.
+2026-07-02 00:00:14,068 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073437084979284 responded with 429. Retrying in 0.48 seconds.
+2026-07-02 00:00:14,912 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073433754566779 responded with 429. Retrying in 0.64 seconds.
+2026-07-02 00:00:15,851 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522073430386675795 responded with 429. Retrying in 0.69 seconds.
+2026-07-02 00:00:41,983 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-02 00:22:03,706 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 03:53:54,938 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 04:27:19,091 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 06:03:46,355 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 09:16:11,541 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 10:27:34,823 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 13:34:59,990 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 15:18:02,202 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 17:17:14,281 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 18:11:50,348 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 19:26:05,581 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-02 23:02:03,971 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 00:00:02,931 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074479063339240 responded with 429. Retrying in 0.74 seconds.
+2026-07-03 00:00:04,032 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074475619815585 responded with 429. Retrying in 0.64 seconds.
+2026-07-03 00:00:05,071 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074471165329430 responded with 429. Retrying in 0.62 seconds.
+2026-07-03 00:00:06,101 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074453926871111 responded with 429. Retrying in 0.61 seconds.
+2026-07-03 00:00:07,107 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074449917251766 responded with 429. Retrying in 0.58 seconds.
+2026-07-03 00:00:07,984 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074446372798575 responded with 429. Retrying in 0.69 seconds.
+2026-07-03 00:00:09,143 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074442891530431 responded with 429. Retrying in 0.53 seconds.
+2026-07-03 00:00:10,017 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074439448137822 responded with 429. Retrying in 0.67 seconds.
+2026-07-03 00:00:10,986 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074435928985651 responded with 429. Retrying in 0.69 seconds.
+2026-07-03 00:00:12,021 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074431818567803 responded with 429. Retrying in 0.66 seconds.
+2026-07-03 00:00:13,019 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074428085637294 responded with 429. Retrying in 0.66 seconds.
+2026-07-03 00:00:14,038 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074424130408489 responded with 429. Retrying in 0.64 seconds.
+2026-07-03 00:00:15,058 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074419948683357 responded with 429. Retrying in 0.63 seconds.
+2026-07-03 00:00:15,995 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522074405222744148 responded with 429. Retrying in 0.68 seconds.
+2026-07-03 00:00:41,437 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-03 00:21:10,582 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 02:46:39,549 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 03:24:25,190 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 04:12:29,488 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 04:55:45,020 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 07:01:38,916 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 08:46:34,231 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 09:22:43,904 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 09:52:21,056 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 11:02:48,936 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 12:27:12,626 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 12:35:27,720 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 15:09:57,138 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 16:31:57,989 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 17:20:33,052 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 17:39:36,596 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 19:18:46,345 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 20:42:30,150 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-03 23:20:03,250 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 00:00:05,000 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436854140375293 responded with 429. Retrying in 0.68 seconds.
+2026-07-04 00:00:06,240 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436849757458443 responded with 429. Retrying in 0.43 seconds.
+2026-07-04 00:00:07,158 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436845642842233 responded with 429. Retrying in 0.52 seconds.
+2026-07-04 00:00:11,541 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436821382856917 responded with 429. Retrying in 0.30 seconds.
+2026-07-04 00:00:12,167 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436817746530335 responded with 429. Retrying in 0.51 seconds.
+2026-07-04 00:00:13,009 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436814466715700 responded with 429. Retrying in 0.67 seconds.
+2026-07-04 00:00:14,078 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436806480498751 responded with 429. Retrying in 0.60 seconds.
+2026-07-04 00:00:14,971 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436798436081785 responded with 429. Retrying in 0.70 seconds.
+2026-07-04 00:00:16,095 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522436793239208027 responded with 429. Retrying in 0.59 seconds.
+2026-07-04 00:00:38,906 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 00:00:47,222 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-04 02:44:16,838 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 03:07:06,716 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 06:05:34,165 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 08:14:20,198 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 10:34:25,325 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 13:52:53,748 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 17:17:23,643 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 20:23:47,523 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 21:00:13,486 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-04 23:16:31,324 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 00:00:03,396 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799268467966107 responded with 429. Retrying in 0.62 seconds.
+2026-07-05 00:00:04,908 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799261379465280 responded with 429. Retrying in 0.30 seconds.
+2026-07-05 00:00:05,688 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799256392433719 responded with 429. Retrying in 0.33 seconds.
+2026-07-05 00:00:06,329 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799233739001977 responded with 429. Retrying in 0.70 seconds.
+2026-07-05 00:00:07,349 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799230199009343 responded with 429. Retrying in 0.68 seconds.
+2026-07-05 00:00:08,396 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799226340245613 responded with 429. Retrying in 0.63 seconds.
+2026-07-05 00:00:09,459 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799221567393844 responded with 429. Retrying in 0.56 seconds.
+2026-07-05 00:00:10,331 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799217297326226 responded with 429. Retrying in 0.69 seconds.
+2026-07-05 00:00:11,452 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799213069734042 responded with 429. Retrying in 0.57 seconds.
+2026-07-05 00:00:12,389 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799206346133677 responded with 429. Retrying in 0.63 seconds.
+2026-07-05 00:00:13,371 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799196145586268 responded with 429. Retrying in 0.65 seconds.
+2026-07-05 00:00:14,352 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799192337154150 responded with 429. Retrying in 0.67 seconds.
+2026-07-05 00:00:15,398 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799186268131501 responded with 429. Retrying in 0.65 seconds.
+2026-07-05 00:00:16,462 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1522799181599871197 responded with 429. Retrying in 0.57 seconds.
+2026-07-05 00:00:41,852 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-05 02:45:31,775 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 03:23:58,965 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 05:36:07,580 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 06:21:19,182 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 08:26:16,700 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 09:54:49,006 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 10:19:27,642 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 11:24:31,142 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 13:47:06,338 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 16:38:45,361 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 18:01:10,154 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 18:25:59,342 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-05 21:05:48,305 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 00:00:02,933 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161641363963916 responded with 429. Retrying in 0.63 seconds.
+2026-07-06 00:00:04,021 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161636398039195 responded with 429. Retrying in 0.53 seconds.
+2026-07-06 00:00:04,991 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161631985504388 responded with 429. Retrying in 0.57 seconds.
+2026-07-06 00:00:05,858 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161628009304246 responded with 429. Retrying in 0.70 seconds.
+2026-07-06 00:00:06,959 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161612591042713 responded with 429. Retrying in 0.59 seconds.
+2026-07-06 00:00:07,904 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161608308785153 responded with 429. Retrying in 0.65 seconds.
+2026-07-06 00:00:09,168 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161603778805841 responded with 429. Retrying in 0.42 seconds.
+2026-07-06 00:00:10,006 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161598439723041 responded with 429. Retrying in 0.55 seconds.
+2026-07-06 00:00:10,996 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161593888772231 responded with 429. Retrying in 0.59 seconds.
+2026-07-06 00:00:13,030 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161585038790779 responded with 429. Retrying in 0.52 seconds.
+2026-07-06 00:00:13,931 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161580924174437 responded with 429. Retrying in 0.62 seconds.
+2026-07-06 00:00:14,905 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161576943911054 responded with 429. Retrying in 0.65 seconds.
+2026-07-06 00:00:15,883 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523161570883010561 responded with 429. Retrying in 0.67 seconds.
+2026-07-06 00:00:42,469 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-06 00:08:51,443 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 03:21:03,353 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 03:40:46,296 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 07:39:41,679 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 09:39:14,092 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 10:42:20,225 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 11:28:55,407 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 11:50:14,300 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 14:32:25,727 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 16:32:02,015 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 19:39:22,163 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-06 23:39:20,295 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 00:00:02,666 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524030957879469 responded with 429. Retrying in 0.30 seconds.
+2026-07-07 00:00:03,305 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524025848959221 responded with 429. Retrying in 0.38 seconds.
+2026-07-07 00:00:03,992 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524021998850180 responded with 429. Retrying in 0.68 seconds.
+2026-07-07 00:00:05,083 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524015237632002 responded with 429. Retrying in 0.60 seconds.
+2026-07-07 00:00:06,075 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524010342617170 responded with 429. Retrying in 0.60 seconds.
+2026-07-07 00:00:07,020 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524006165221450 responded with 429. Retrying in 0.67 seconds.
+2026-07-07 00:00:08,037 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523524002205925508 responded with 429. Retrying in 0.64 seconds.
+2026-07-07 00:00:09,215 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523998091051211 responded with 429. Retrying in 0.46 seconds.
+2026-07-07 00:00:09,975 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523993922179154 responded with 429. Retrying in 0.70 seconds.
+2026-07-07 00:00:11,046 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523990319140995 responded with 429. Retrying in 0.63 seconds.
+2026-07-07 00:00:11,980 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523986892390433 responded with 429. Retrying in 0.69 seconds.
+2026-07-07 00:00:13,033 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523979594305568 responded with 429. Retrying in 0.64 seconds.
+2026-07-07 00:00:14,098 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523975479558156 responded with 429. Retrying in 0.58 seconds.
+2026-07-07 00:00:15,102 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523964973088832 responded with 429. Retrying in 0.57 seconds.
+2026-07-07 00:00:16,494 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523523957431730296 responded with 429. Retrying in 0.30 seconds.
+2026-07-07 00:00:38,125 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-07 00:07:55,253 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 02:40:32,056 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 03:44:19,201 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 04:45:51,235 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 08:05:31,731 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 10:08:02,994 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 10:54:06,902 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 10:56:54,932 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 11:02:42,715 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 11:40:35,208 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 12:14:10,921 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 12:41:19,734 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 14:25:54,547 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 17:27:14,128 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 18:42:02,044 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 20:04:02,510 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 21:40:15,375 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-07 23:09:36,087 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 00:00:03,022 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886402784460883 responded with 429. Retrying in 0.52 seconds.
+2026-07-08 00:00:04,248 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886398720049253 responded with 429. Retrying in 0.30 seconds.
+2026-07-08 00:00:05,018 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886395209547789 responded with 429. Retrying in 0.53 seconds.
+2026-07-08 00:00:05,883 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886391358918739 responded with 429. Retrying in 0.65 seconds.
+2026-07-08 00:00:07,140 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886387697422530 responded with 429. Retrying in 0.39 seconds.
+2026-07-08 00:00:07,905 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886383914291362 responded with 429. Retrying in 0.62 seconds.
+2026-07-08 00:00:09,061 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886380139417601 responded with 429. Retrying in 0.49 seconds.
+2026-07-08 00:00:10,038 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886376884637747 responded with 429. Retrying in 0.50 seconds.
+2026-07-08 00:00:11,164 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886371184443473 responded with 429. Retrying in 0.40 seconds.
+2026-07-08 00:00:11,906 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886366537289740 responded with 429. Retrying in 0.63 seconds.
+2026-07-08 00:00:12,843 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886361860509758 responded with 429. Retrying in 0.69 seconds.
+2026-07-08 00:00:13,995 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886357460684801 responded with 429. Retrying in 0.57 seconds.
+2026-07-08 00:00:15,060 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886353891463189 responded with 429. Retrying in 0.48 seconds.
+2026-07-08 00:00:15,947 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1523886345611907263 responded with 429. Retrying in 0.59 seconds.
+2026-07-08 00:00:40,687 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-08 00:52:10,973 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 02:49:36,289 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 05:34:46,968 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 06:05:45,878 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 08:44:59,079 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 11:23:08,049 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 12:22:01,187 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 14:54:28,290 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 17:18:53,921 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 17:21:27,152 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 17:46:48,229 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 18:33:10,186 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 22:04:58,713 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-08 23:46:22,733 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 00:00:03,259 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248799642652683 responded with 429. Retrying in 0.39 seconds.
+2026-07-09 00:00:04,104 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248795527905401 responded with 429. Retrying in 0.54 seconds.
+2026-07-09 00:00:05,103 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248789504753877 responded with 429. Retrying in 0.54 seconds.
+2026-07-09 00:00:06,113 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248783737852005 responded with 429. Retrying in 0.54 seconds.
+2026-07-09 00:00:06,927 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248777719025705 responded with 429. Retrying in 0.71 seconds.
+2026-07-09 00:00:08,064 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248771800727748 responded with 429. Retrying in 0.61 seconds.
+2026-07-09 00:00:09,049 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248767572873299 responded with 429. Retrying in 0.60 seconds.
+2026-07-09 00:00:09,965 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248764246917161 responded with 429. Retrying in 0.68 seconds.
+2026-07-09 00:00:10,959 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248759767138418 responded with 429. Retrying in 0.68 seconds.
+2026-07-09 00:00:11,942 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248755485016108 responded with 429. Retrying in 0.70 seconds.
+2026-07-09 00:00:12,992 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248749835157586 responded with 429. Retrying in 0.66 seconds.
+2026-07-09 00:00:13,972 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248743942033491 responded with 429. Retrying in 0.67 seconds.
+2026-07-09 00:00:15,367 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248738623656237 responded with 429. Retrying in 0.31 seconds.
+2026-07-09 00:00:16,001 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524248732596572393 responded with 429. Retrying in 0.64 seconds.
+2026-07-09 00:00:38,652 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-09 01:59:01,027 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 04:25:39,884 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 05:20:25,168 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 05:45:32,694 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 06:17:12,110 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 06:22:18,172 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 06:40:20,068 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 08:31:38,970 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 09:24:42,418 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 09:41:26,992 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 12:51:07,382 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 14:11:08,943 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 16:27:52,999 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 17:44:49,893 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 19:51:06,236 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 21:40:34,454 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 21:55:50,064 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-09 22:25:28,729 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 00:00:02,480 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611182336675982 responded with 429. Retrying in 0.30 seconds.
+2026-07-10 00:00:03,523 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611177458700359 responded with 429. Retrying in 0.30 seconds.
+2026-07-10 00:00:04,218 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611173276979331 responded with 429. Retrying in 0.37 seconds.
+2026-07-10 00:00:04,905 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611169355305083 responded with 429. Retrying in 0.67 seconds.
+2026-07-10 00:00:05,916 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611165831954540 responded with 429. Retrying in 0.66 seconds.
+2026-07-10 00:00:06,936 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611162128257126 responded with 429. Retrying in 0.65 seconds.
+2026-07-10 00:00:07,938 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611158097526926 responded with 429. Retrying in 0.64 seconds.
+2026-07-10 00:00:08,876 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611153706094717 responded with 429. Retrying in 0.70 seconds.
+2026-07-10 00:00:09,921 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611149260128260 responded with 429. Retrying in 0.66 seconds.
+2026-07-10 00:00:10,944 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611146043097201 responded with 429. Retrying in 0.64 seconds.
+2026-07-10 00:00:11,921 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611142092197889 responded with 429. Retrying in 0.67 seconds.
+2026-07-10 00:00:12,948 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611137650298940 responded with 429. Retrying in 0.63 seconds.
+2026-07-10 00:00:13,897 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611133112062007 responded with 429. Retrying in 0.69 seconds.
+2026-07-10 00:00:14,965 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611127709929617 responded with 429. Retrying in 0.61 seconds.
+2026-07-10 00:00:15,903 | WARNING | discord.http | We are being rate limited. DELETE https://discord.com/api/v10/channels/1516930898963075132/messages/1524611120839524393 responded with 429. Retrying in 0.68 seconds.
+2026-07-10 00:00:40,237 | INFO | motocatalogo | Catálogo reconstruído: 21 publicações, 21 mensagens antigas apagadas, 0 pôsteres ausentes.
+2026-07-10 01:24:26,425 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 01:55:38,279 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 02:57:21,826 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 05:16:56,322 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 07:16:00,866 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 08:58:55,652 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 09:50:14,764 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 10:53:26,111 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.
+2026-07-10 13:00:27,685 | INFO | discord.gateway | Shard ID None has successfully RESUMED session 07965c4015014133938b3bb9a7d27aaa.

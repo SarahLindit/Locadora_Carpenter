@@ -1,0 +1,17 @@
+VALIDAÇÃO EXECUTADA
+===================
+
+- Sintaxe do novo bot verificada com py_compile.
+- Banco SQLite: PRAGMA integrity_check = ok.
+- Chaves estrangeiras: nenhum erro.
+- Migração executada duas vezes para conferir idempotência.
+- 12 filmes preservados.
+- 33 avaliações preservadas.
+- 7 usuários preservados.
+- 3 preferências preservadas.
+- 33 avaliações antigas importadas para rating_history.
+- Títulos normalizados e cadastrante preenchidos nos 12 filmes.
+- Nenhuma duplicidade de filme por servidor, título normalizado e ano.
+- Nenhuma avaliação órfã ou fora do intervalo de 0 a 10.
+- Comandos /atualizar e /catalogo atualizar registrados.
+- Recuperação de pôster legado por título e por URL do embed testada em cópia temporária.
